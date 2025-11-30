@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/TutorConnect_frontend/static/css/main.9e6f60d6.css",
+    "main.js": "/TutorConnect_frontend/static/js/main.22791a69.js",
+    "index.html": "/TutorConnect_frontend/index.html",
+    "main.9e6f60d6.css.map": "/TutorConnect_frontend/static/css/main.9e6f60d6.css.map",
+    "main.22791a69.js.map": "/TutorConnect_frontend/static/js/main.22791a69.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e6f60d6.css",
+    "static/js/main.22791a69.js"
+  ]
+}
